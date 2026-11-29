@@ -3,62 +3,59 @@
 <text x="24" y="36" font-size="20" font-weight="700" fill="#3a2210">Buku per kategori</text>
 <text x="288" y="77" font-size="14" fill="#3a2210" text-anchor="end">Novel Terjemahan &amp; Populer</text>
 <rect x="300" y="62" width="550.0" height="20" rx="4" fill="#8b5e34"/>
-<text x="858.0" y="77" font-size="13" fill="#5a3a1e">353</text>
+<text x="858.0" y="77" font-size="13" fill="#5a3a1e">335</text>
 <text x="288" y="107" font-size="14" fill="#3a2210" text-anchor="end">Filsafat</text>
-<rect x="300" y="92" width="469.0" height="20" rx="4" fill="#8b5e34"/>
-<text x="777.0" y="107" font-size="13" fill="#5a3a1e">301</text>
+<rect x="300" y="92" width="494.2" height="20" rx="4" fill="#8b5e34"/>
+<text x="802.2" y="107" font-size="13" fill="#5a3a1e">301</text>
 <text x="288" y="137" font-size="14" fill="#3a2210" text-anchor="end">Sastra Indonesia</text>
-<rect x="300" y="122" width="183.9" height="20" rx="4" fill="#8b5e34"/>
-<text x="491.9" y="137" font-size="13" fill="#5a3a1e">118</text>
+<rect x="300" y="122" width="182.2" height="20" rx="4" fill="#8b5e34"/>
+<text x="490.2" y="137" font-size="13" fill="#5a3a1e">111</text>
 <text x="288" y="167" font-size="14" fill="#3a2210" text-anchor="end">Sosial Politik Filsafat</text>
-<rect x="300" y="152" width="158.9" height="20" rx="4" fill="#8b5e34"/>
-<text x="466.9" y="167" font-size="13" fill="#5a3a1e">102</text>
+<rect x="300" y="152" width="167.5" height="20" rx="4" fill="#8b5e34"/>
+<text x="475.5" y="167" font-size="13" fill="#5a3a1e">102</text>
 <text x="288" y="197" font-size="14" fill="#3a2210" text-anchor="end">Novel Romansa</text>
-<rect x="300" y="182" width="77.9" height="20" rx="4" fill="#8b5e34"/>
-<text x="385.9" y="197" font-size="13" fill="#5a3a1e">50</text>
+<rect x="300" y="182" width="82.1" height="20" rx="4" fill="#8b5e34"/>
+<text x="390.1" y="197" font-size="13" fill="#5a3a1e">50</text>
 <text x="288" y="227" font-size="14" fill="#3a2210" text-anchor="end">Islam</text>
-<rect x="300" y="212" width="74.8" height="20" rx="4" fill="#8b5e34"/>
-<text x="382.8" y="227" font-size="13" fill="#5a3a1e">48</text>
+<rect x="300" y="212" width="78.8" height="20" rx="4" fill="#8b5e34"/>
+<text x="386.8" y="227" font-size="13" fill="#5a3a1e">48</text>
 <text x="288" y="257" font-size="14" fill="#3a2210" text-anchor="end">Teologi Kristen</text>
-<rect x="300" y="242" width="74.8" height="20" rx="4" fill="#8b5e34"/>
-<text x="382.8" y="257" font-size="13" fill="#5a3a1e">48</text>
+<rect x="300" y="242" width="78.8" height="20" rx="4" fill="#8b5e34"/>
+<text x="386.8" y="257" font-size="13" fill="#5a3a1e">48</text>
 <text x="288" y="287" font-size="14" fill="#3a2210" text-anchor="end">Sastra Dunia</text>
-<rect x="300" y="272" width="63.9" height="20" rx="4" fill="#8b5e34"/>
-<text x="371.9" y="287" font-size="13" fill="#5a3a1e">41</text>
-<text x="288" y="317" font-size="14" fill="#3a2210" text-anchor="end">Makalah</text>
-<rect x="300" y="302" width="46.7" height="20" rx="4" fill="#8b5e34"/>
-<text x="354.7" y="317" font-size="13" fill="#5a3a1e">30</text>
-<text x="288" y="347" font-size="14" fill="#3a2210" text-anchor="end">Origami</text>
-<rect x="300" y="332" width="42.1" height="20" rx="4" fill="#8b5e34"/>
-<text x="350.1" y="347" font-size="13" fill="#5a3a1e">27</text>
-<text x="288" y="377" font-size="14" fill="#3a2210" text-anchor="end">Sejarah &amp; Budaya</text>
-<rect x="300" y="362" width="26.5" height="20" rx="4" fill="#8b5e34"/>
-<text x="334.5" y="377" font-size="13" fill="#5a3a1e">17</text>
-<text x="288" y="407" font-size="14" fill="#3a2210" text-anchor="end">Kesehatan</text>
-<rect x="300" y="392" width="26.5" height="20" rx="4" fill="#8b5e34"/>
-<text x="334.5" y="407" font-size="13" fill="#5a3a1e">17</text>
-<text x="288" y="437" font-size="14" fill="#3a2210" text-anchor="end">Bahasa &amp; Ujian</text>
-<rect x="300" y="422" width="26.5" height="20" rx="4" fill="#8b5e34"/>
-<text x="334.5" y="437" font-size="13" fill="#5a3a1e">17</text>
-<text x="288" y="467" font-size="14" fill="#3a2210" text-anchor="end">Puisi</text>
-<rect x="300" y="452" width="20.3" height="20" rx="4" fill="#8b5e34"/>
-<text x="328.3" y="467" font-size="13" fill="#5a3a1e">13</text>
-<text x="288" y="497" font-size="14" fill="#3a2210" text-anchor="end">Majalah</text>
-<rect x="300" y="482" width="14.0" height="20" rx="4" fill="#8b5e34"/>
-<text x="322.0" y="497" font-size="13" fill="#5a3a1e">9</text>
-<text x="288" y="527" font-size="14" fill="#3a2210" text-anchor="end">Referensi &amp; Keterampilan</text>
-<rect x="300" y="512" width="9.3" height="20" rx="4" fill="#8b5e34"/>
-<text x="317.3" y="527" font-size="13" fill="#5a3a1e">6</text>
+<rect x="300" y="272" width="59.1" height="20" rx="4" fill="#8b5e34"/>
+<text x="367.1" y="287" font-size="13" fill="#5a3a1e">36</text>
+<text x="288" y="317" font-size="14" fill="#3a2210" text-anchor="end">Origami</text>
+<rect x="300" y="302" width="44.3" height="20" rx="4" fill="#8b5e34"/>
+<text x="352.3" y="317" font-size="13" fill="#5a3a1e">27</text>
+<text x="288" y="347" font-size="14" fill="#3a2210" text-anchor="end">Bahasa &amp; Ujian</text>
+<rect x="300" y="332" width="27.9" height="20" rx="4" fill="#8b5e34"/>
+<text x="335.9" y="347" font-size="13" fill="#5a3a1e">17</text>
+<text x="288" y="377" font-size="14" fill="#3a2210" text-anchor="end">Kesehatan</text>
+<rect x="300" y="362" width="27.9" height="20" rx="4" fill="#8b5e34"/>
+<text x="335.9" y="377" font-size="13" fill="#5a3a1e">17</text>
+<text x="288" y="407" font-size="14" fill="#3a2210" text-anchor="end">Sejarah &amp; Budaya</text>
+<rect x="300" y="392" width="27.9" height="20" rx="4" fill="#8b5e34"/>
+<text x="335.9" y="407" font-size="13" fill="#5a3a1e">17</text>
+<text x="288" y="437" font-size="14" fill="#3a2210" text-anchor="end">Puisi</text>
+<rect x="300" y="422" width="21.3" height="20" rx="4" fill="#8b5e34"/>
+<text x="329.3" y="437" font-size="13" fill="#5a3a1e">13</text>
+<text x="288" y="467" font-size="14" fill="#3a2210" text-anchor="end">Majalah</text>
+<rect x="300" y="452" width="14.8" height="20" rx="4" fill="#8b5e34"/>
+<text x="322.8" y="467" font-size="13" fill="#5a3a1e">9</text>
+<text x="288" y="497" font-size="14" fill="#3a2210" text-anchor="end">Referensi &amp; Keterampilan</text>
+<rect x="300" y="482" width="9.9" height="20" rx="4" fill="#8b5e34"/>
+<text x="317.9" y="497" font-size="13" fill="#5a3a1e">6</text>
+<text x="288" y="527" font-size="14" fill="#3a2210" text-anchor="end">Ekonomi &amp; Hukum</text>
+<rect x="300" y="512" width="6.6" height="20" rx="4" fill="#8b5e34"/>
+<text x="314.6" y="527" font-size="13" fill="#5a3a1e">4</text>
 <text x="288" y="557" font-size="14" fill="#3a2210" text-anchor="end">Lingkungan</text>
-<rect x="300" y="542" width="6.2" height="20" rx="4" fill="#8b5e34"/>
-<text x="314.2" y="557" font-size="13" fill="#5a3a1e">4</text>
-<text x="288" y="587" font-size="14" fill="#3a2210" text-anchor="end">Ekonomi &amp; Hukum</text>
-<rect x="300" y="572" width="6.2" height="20" rx="4" fill="#8b5e34"/>
-<text x="314.2" y="587" font-size="13" fill="#5a3a1e">4</text>
-<text x="288" y="617" font-size="14" fill="#3a2210" text-anchor="end">Cerita Anak &amp; Legenda</text>
-<rect x="300" y="602" width="4.7" height="20" rx="4" fill="#8b5e34"/>
-<text x="312.7" y="617" font-size="13" fill="#5a3a1e">3</text>
-<text x="288" y="647" font-size="14" fill="#3a2210" text-anchor="end">Spiritual &amp; Motivasi</text>
-<rect x="300" y="632" width="3.1" height="20" rx="4" fill="#8b5e34"/>
-<text x="311.1" y="647" font-size="13" fill="#5a3a1e">2</text>
+<rect x="300" y="542" width="6.6" height="20" rx="4" fill="#8b5e34"/>
+<text x="314.6" y="557" font-size="13" fill="#5a3a1e">4</text>
+<text x="288" y="587" font-size="14" fill="#3a2210" text-anchor="end">Cerita Anak &amp; Legenda</text>
+<rect x="300" y="572" width="4.9" height="20" rx="4" fill="#8b5e34"/>
+<text x="312.9" y="587" font-size="13" fill="#5a3a1e">3</text>
+<text x="288" y="617" font-size="14" fill="#3a2210" text-anchor="end">Spiritual &amp; Motivasi</text>
+<rect x="300" y="602" width="3.3" height="20" rx="4" fill="#8b5e34"/>
+<text x="311.3" y="617" font-size="13" fill="#5a3a1e">2</text>
 </svg>
