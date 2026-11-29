@@ -3,62 +3,59 @@
 <text x="24" y="36" font-size="20" font-weight="700" fill="#3a2210">Ukuran per kategori (GB)</text>
 <text x="288" y="77" font-size="14" fill="#3a2210" text-anchor="end">Novel Terjemahan &amp; Populer</text>
 <rect x="300" y="62" width="550.0" height="20" rx="4" fill="#c08a4b"/>
-<text x="858.0" y="77" font-size="13" fill="#5a3a1e">0.87 GB</text>
+<text x="858.0" y="77" font-size="13" fill="#5a3a1e">0.78 GB</text>
 <text x="288" y="107" font-size="14" fill="#3a2210" text-anchor="end">Sosial Politik Filsafat</text>
-<rect x="300" y="92" width="203.5" height="20" rx="4" fill="#c08a4b"/>
-<text x="511.5" y="107" font-size="13" fill="#5a3a1e">0.32 GB</text>
+<rect x="300" y="92" width="226.2" height="20" rx="4" fill="#c08a4b"/>
+<text x="534.2" y="107" font-size="13" fill="#5a3a1e">0.32 GB</text>
 <text x="288" y="137" font-size="14" fill="#3a2210" text-anchor="end">Islam</text>
-<rect x="300" y="122" width="199.0" height="20" rx="4" fill="#c08a4b"/>
-<text x="507.0" y="137" font-size="13" fill="#5a3a1e">0.31 GB</text>
+<rect x="300" y="122" width="221.1" height="20" rx="4" fill="#c08a4b"/>
+<text x="529.1" y="137" font-size="13" fill="#5a3a1e">0.31 GB</text>
 <text x="288" y="167" font-size="14" fill="#3a2210" text-anchor="end">Filsafat</text>
-<rect x="300" y="152" width="194.6" height="20" rx="4" fill="#c08a4b"/>
-<text x="502.6" y="167" font-size="13" fill="#5a3a1e">0.31 GB</text>
+<rect x="300" y="152" width="216.3" height="20" rx="4" fill="#c08a4b"/>
+<text x="524.3" y="167" font-size="13" fill="#5a3a1e">0.31 GB</text>
 <text x="288" y="197" font-size="14" fill="#3a2210" text-anchor="end">Sastra Indonesia</text>
-<rect x="300" y="182" width="182.2" height="20" rx="4" fill="#c08a4b"/>
-<text x="490.2" y="197" font-size="13" fill="#5a3a1e">0.29 GB</text>
+<rect x="300" y="182" width="179.5" height="20" rx="4" fill="#c08a4b"/>
+<text x="487.5" y="197" font-size="13" fill="#5a3a1e">0.25 GB</text>
 <text x="288" y="227" font-size="14" fill="#3a2210" text-anchor="end">Novel Romansa</text>
-<rect x="300" y="212" width="133.5" height="20" rx="4" fill="#c08a4b"/>
-<text x="441.5" y="227" font-size="13" fill="#5a3a1e">0.21 GB</text>
-<text x="288" y="257" font-size="14" fill="#3a2210" text-anchor="end">Sastra Dunia</text>
-<rect x="300" y="242" width="99.6" height="20" rx="4" fill="#c08a4b"/>
-<text x="407.6" y="257" font-size="13" fill="#5a3a1e">0.16 GB</text>
-<text x="288" y="287" font-size="14" fill="#3a2210" text-anchor="end">Majalah</text>
-<rect x="300" y="272" width="96.8" height="20" rx="4" fill="#c08a4b"/>
-<text x="404.8" y="287" font-size="13" fill="#5a3a1e">0.15 GB</text>
+<rect x="300" y="212" width="148.3" height="20" rx="4" fill="#c08a4b"/>
+<text x="456.3" y="227" font-size="13" fill="#5a3a1e">0.21 GB</text>
+<text x="288" y="257" font-size="14" fill="#3a2210" text-anchor="end">Majalah</text>
+<rect x="300" y="242" width="107.6" height="20" rx="4" fill="#c08a4b"/>
+<text x="415.6" y="257" font-size="13" fill="#5a3a1e">0.15 GB</text>
+<text x="288" y="287" font-size="14" fill="#3a2210" text-anchor="end">Sastra Dunia</text>
+<rect x="300" y="272" width="100.5" height="20" rx="4" fill="#c08a4b"/>
+<text x="408.5" y="287" font-size="13" fill="#5a3a1e">0.14 GB</text>
 <text x="288" y="317" font-size="14" fill="#3a2210" text-anchor="end">Puisi</text>
-<rect x="300" y="302" width="36.3" height="20" rx="4" fill="#c08a4b"/>
-<text x="344.3" y="317" font-size="13" fill="#5a3a1e">0.06 GB</text>
+<rect x="300" y="302" width="40.4" height="20" rx="4" fill="#c08a4b"/>
+<text x="348.4" y="317" font-size="13" fill="#5a3a1e">0.06 GB</text>
 <text x="288" y="347" font-size="14" fill="#3a2210" text-anchor="end">Teologi Kristen</text>
-<rect x="300" y="332" width="28.4" height="20" rx="4" fill="#c08a4b"/>
-<text x="336.4" y="347" font-size="13" fill="#5a3a1e">0.04 GB</text>
+<rect x="300" y="332" width="31.6" height="20" rx="4" fill="#c08a4b"/>
+<text x="339.6" y="347" font-size="13" fill="#5a3a1e">0.04 GB</text>
 <text x="288" y="377" font-size="14" fill="#3a2210" text-anchor="end">Sejarah &amp; Budaya</text>
-<rect x="300" y="362" width="12.2" height="20" rx="4" fill="#c08a4b"/>
-<text x="320.2" y="377" font-size="13" fill="#5a3a1e">0.02 GB</text>
-<text x="288" y="407" font-size="14" fill="#3a2210" text-anchor="end">Makalah</text>
-<rect x="300" y="392" width="11.6" height="20" rx="4" fill="#c08a4b"/>
-<text x="319.6" y="407" font-size="13" fill="#5a3a1e">0.02 GB</text>
-<text x="288" y="437" font-size="14" fill="#3a2210" text-anchor="end">Kesehatan</text>
-<rect x="300" y="422" width="10.3" height="20" rx="4" fill="#c08a4b"/>
-<text x="318.3" y="437" font-size="13" fill="#5a3a1e">0.02 GB</text>
-<text x="288" y="467" font-size="14" fill="#3a2210" text-anchor="end">Bahasa &amp; Ujian</text>
-<rect x="300" y="452" width="8.3" height="20" rx="4" fill="#c08a4b"/>
-<text x="316.3" y="467" font-size="13" fill="#5a3a1e">0.01 GB</text>
-<text x="288" y="497" font-size="14" fill="#3a2210" text-anchor="end">Lingkungan</text>
-<rect x="300" y="482" width="5.7" height="20" rx="4" fill="#c08a4b"/>
-<text x="313.7" y="497" font-size="13" fill="#5a3a1e">0.01 GB</text>
-<text x="288" y="527" font-size="14" fill="#3a2210" text-anchor="end">Ekonomi &amp; Hukum</text>
-<rect x="300" y="512" width="5.4" height="20" rx="4" fill="#c08a4b"/>
-<text x="313.4" y="527" font-size="13" fill="#5a3a1e">0.01 GB</text>
-<text x="288" y="557" font-size="14" fill="#3a2210" text-anchor="end">Cerita Anak &amp; Legenda</text>
-<rect x="300" y="542" width="4.6" height="20" rx="4" fill="#c08a4b"/>
-<text x="312.6" y="557" font-size="13" fill="#5a3a1e">0.01 GB</text>
-<text x="288" y="587" font-size="14" fill="#3a2210" text-anchor="end">Spiritual &amp; Motivasi</text>
-<rect x="300" y="572" width="2.5" height="20" rx="4" fill="#c08a4b"/>
-<text x="310.5" y="587" font-size="13" fill="#5a3a1e">0.00 GB</text>
-<text x="288" y="617" font-size="14" fill="#3a2210" text-anchor="end">Referensi &amp; Keterampilan</text>
+<rect x="300" y="362" width="13.6" height="20" rx="4" fill="#c08a4b"/>
+<text x="321.6" y="377" font-size="13" fill="#5a3a1e">0.02 GB</text>
+<text x="288" y="407" font-size="14" fill="#3a2210" text-anchor="end">Kesehatan</text>
+<rect x="300" y="392" width="11.4" height="20" rx="4" fill="#c08a4b"/>
+<text x="319.4" y="407" font-size="13" fill="#5a3a1e">0.02 GB</text>
+<text x="288" y="437" font-size="14" fill="#3a2210" text-anchor="end">Bahasa &amp; Ujian</text>
+<rect x="300" y="422" width="9.2" height="20" rx="4" fill="#c08a4b"/>
+<text x="317.2" y="437" font-size="13" fill="#5a3a1e">0.01 GB</text>
+<text x="288" y="467" font-size="14" fill="#3a2210" text-anchor="end">Lingkungan</text>
+<rect x="300" y="452" width="6.3" height="20" rx="4" fill="#c08a4b"/>
+<text x="314.3" y="467" font-size="13" fill="#5a3a1e">0.01 GB</text>
+<text x="288" y="497" font-size="14" fill="#3a2210" text-anchor="end">Ekonomi &amp; Hukum</text>
+<rect x="300" y="482" width="6.0" height="20" rx="4" fill="#c08a4b"/>
+<text x="314.0" y="497" font-size="13" fill="#5a3a1e">0.01 GB</text>
+<text x="288" y="527" font-size="14" fill="#3a2210" text-anchor="end">Cerita Anak &amp; Legenda</text>
+<rect x="300" y="512" width="5.1" height="20" rx="4" fill="#c08a4b"/>
+<text x="313.1" y="527" font-size="13" fill="#5a3a1e">0.01 GB</text>
+<text x="288" y="557" font-size="14" fill="#3a2210" text-anchor="end">Spiritual &amp; Motivasi</text>
+<rect x="300" y="542" width="2.8" height="20" rx="4" fill="#c08a4b"/>
+<text x="310.8" y="557" font-size="13" fill="#5a3a1e">0.00 GB</text>
+<text x="288" y="587" font-size="14" fill="#3a2210" text-anchor="end">Referensi &amp; Keterampilan</text>
+<rect x="300" y="572" width="2.0" height="20" rx="4" fill="#c08a4b"/>
+<text x="310.0" y="587" font-size="13" fill="#5a3a1e">0.00 GB</text>
+<text x="288" y="617" font-size="14" fill="#3a2210" text-anchor="end">Origami</text>
 <rect x="300" y="602" width="2.0" height="20" rx="4" fill="#c08a4b"/>
-<text x="309.5" y="617" font-size="13" fill="#5a3a1e">0.00 GB</text>
-<text x="288" y="647" font-size="14" fill="#3a2210" text-anchor="end">Origami</text>
-<rect x="300" y="632" width="2.0" height="20" rx="4" fill="#c08a4b"/>
-<text x="309.5" y="647" font-size="13" fill="#5a3a1e">0.00 GB</text>
+<text x="310.0" y="617" font-size="13" fill="#5a3a1e">0.00 GB</text>
 </svg>
